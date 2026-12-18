@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.UniCounter" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E1015</item>
+        <item name="android:colorAccent">#69E4BD</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:navigationBarColor">#0E1015</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
