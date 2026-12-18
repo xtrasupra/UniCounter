@@ -1,0 +1,7 @@
+* text=auto eol=lf
+gradlew.bat text eol=crlf
+vibetz.txt -text
+*.jar binary
+*.png binary
+*.mp4 binary
+*.woff2 binary
