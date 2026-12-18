@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1016">
+  <meta name="description" content="UniCounter — открытое Android-приложение для подсчёта повторов, страниц и привычек. Выбирайте шаг, пределы, цвет и звук. Работает без интернета.">
+  <meta property="og:title" content="UniCounter · Считайте что угодно">
+  <meta property="og:image" content="https://xtrasupra.github.io/UniCounter/preview.jpg">
+  <title>UniCounter — счётчики для Android</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./demo.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+    <symbol id="water" viewBox="0 0 24 24"><path d="M12 2C10 6 5 10 5 14a7 7 0 1 0 14 0C19 10 14 6 12 2ZM8.5 14q0 3 3 3.5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+    <symbol id="gym" viewBox="0 0 24 24"><path d="M2 10v4M5 7v10M8 5v14M8 12h8M16 5v14M19 7v10M22 10v4"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56v-2.14c-3.21.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.71 1.26 3.37.97.11-.75.41-1.26.74-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11.1 11.1 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.42.36.79 1.06.79 2.14v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="logo.svg" width="46" height="46" alt="">UniCounter</a>
+    <nav aria-label="Навигация">
+      <a href="#video">Демо</a>
+      <a href="https://github.com/xtrasupra/UniCounter/blob/main/vibetz.txt">Техзадание</a>
+      <a class="repo" href="https://github.com/xtrasupra/UniCounter"><svg><use href="#github"/></svg>GitHub</a>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <section class="copy">
+        <p class="eyebrow"><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M3 19a13 13 0 0 1 26 0ZM9.5 8 6 2M22.5 8 26 2" fill="currentColor"/><circle cx="10" cy="14" r="1.6" fill="#0c1016" stroke="none"/><circle cx="22" cy="14" r="1.6" fill="#0c1016" stroke="none"/></svg>Android 8.0+ <i></i> открытый код</p>
+        <h1>Считайте<br><em>что угодно.</em></h1>
+        <p class="lead">Стаканы воды, страницы книг или подходы на&nbsp;тренировке. Соберите счётчики в&nbsp;проекты и&nbsp;задайте свой шаг для каждого.</p>
+        <div class="actions">
+          <a class="watch" href="#video"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4v16l14-8Z"/></svg>Смотреть демо<span>0:32</span></a>
+          <a class="source" href="https://github.com/xtrasupra/UniCounter/archive/refs/heads/main.zip"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Скачать код</a>
+        </div>
+        <p class="fine">Работает без интернета и регистрации.</p>
+      </section>
+      <section class="display" aria-label="Попробуйте кнопки счётчиков">
+        <div class="space" aria-hidden="true">
+          <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+          <div class="cube up"><svg><use href="#plus"/></svg></div>
+          <div class="cube down"><svg><use href="#minus"/></svg></div>
+        </div>
+        <div class="phone">
+          <div class="phone-head"><span>Мой день</span><button aria-label="Сбросить все примеры до нуля" title="Сбросить все примеры"><svg><use href="#reset"/></svg></button></div>
+          <div class="title">Счётчики <small>3</small></div>
+          <div id="examples"></div>
+          <p class="tip" aria-live="polite">Попробуйте нажать на плюс</p>
+          <noscript>Для примера включите JavaScript.</noscript>
+        </div>
+      </section>
+    </div>
+    <section class="wrap movie" id="video">
+      <div>
+        <p class="eyebrow">Демо приложения</p>
+        <h2>Одна тренировка за&nbsp;32&nbsp;секунды</h2>
+        <p class="lead">Добавим отжимания, настроим кнопку +5 и&nbsp;смену цвета при достижении цели. Затем сбросим счёт и проверим, как сохраняются значения.</p>
+        <a class="plain" href="demo.mp4" download="UniCounter.mp4">Скачать видео <svg><use href="#external"/></svg></a>
+      </div>
+      <video playsinline controls preload="metadata" poster="preview.jpg" width="1440" height="960" aria-label="Настройка счётчика для отжиманий">
+        <source src="demo.mp4" type="video/mp4">
+        <track kind="descriptions" src="demo.vtt" srclang="ru" label="Описание действий">
+        <a href="demo.mp4">Открыть MP4</a>
+      </video>
+    </section>
+    <section class="wrap story">
+      <h2>Эксперимент<br>по вайбкодингу</h2>
+      <div>
+        <p class="lead">Мы, <a href="https://github.com/xtrasupra">xtrasupra</a> и <a href="https://github.com/KosSashaHelloWorld">KosSashaHelloWorld</a>, вместе сделали UniCounter по короткому техническому заданию. В репозитории можно сравнить исходный замысел с&nbsp;приложением на Kotlin и Jetpack Compose.</p>
+        <a class="plain" href="https://github.com/xtrasupra/UniCounter/blob/main/vibetz.txt">Читать исходное ТЗ <svg><use href="#external"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>UniCounter · Android</span><a href="https://github.com/xtrasupra/UniCounter/blob/main/LICENSE">GNU GPL v3</a></footer>
+</body>
+</html>
