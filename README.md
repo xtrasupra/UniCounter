@@ -4,7 +4,9 @@
 
 **Эксперимент по вайбкодингу.** Мы, [xtrasupra](https://github.com/xtrasupra) и [KosSashaHelloWorld](https://github.com/KosSashaHelloWorld), вместе сделали UniCounter по короткому [техническому заданию](vibetz.txt). Исходный текст сохранили без изменений, чтобы можно было сравнить задумку с результатом.
 
-**[Открыть GitHub Pages](https://xtrasupra.github.io/UniCounter/)** · [Смотреть демо](https://xtrasupra.github.io/UniCounter/#video) · [Скачать видео в MP4](https://raw.githubusercontent.com/xtrasupra/UniCounter/main/docs/demo.mp4) · [Исходное ТЗ](vibetz.txt)
+**[Скачать APK v1.0.0](https://github.com/xtrasupra/UniCounter/releases/download/v1.0.0/UniCounter-1.0.apk)** · [Релизы](https://github.com/xtrasupra/UniCounter/releases) · [GitHub Pages](https://xtrasupra.github.io/UniCounter/) · [Смотреть демо](https://xtrasupra.github.io/UniCounter/#video) · [Скачать MP4](https://raw.githubusercontent.com/xtrasupra/UniCounter/main/docs/demo.mp4) · [Исходное ТЗ](vibetz.txt)
+
+Для установки откройте APK на Android 8.0 или новее. Контрольная сумма SHA-256 указана [в описании релиза](https://github.com/xtrasupra/UniCounter/releases/tag/v1.0.0). У отладочной версии другая подпись. Если вы её установили, перед удалением запишите нужные значения, поскольку при удалении приложения они стираются.
 
 ## Демонстрация
 
